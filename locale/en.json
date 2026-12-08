@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Task plan memo",
+    "description": "A floating memo that shows the current task plan and progress, and asks you to confirm or change the plan before the agent runs anything that changes state.",
+    "detail": "docs/DETAIL.md"
+  }
+}
